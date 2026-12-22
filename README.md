@@ -39,7 +39,6 @@ The sample is monthly, from January 2007 to November 2026 (239 months). The samp
 | policyuncertainty.com | `epu_policyuncertainty.csv` | US Economic Policy Uncertainty index (Baker, Bloom and Davis, 2016) |
 | matteoiacoviello.com | `gpr_historical.csv` | Geopolitical Risk index, historical series (Caldara and Iacoviello, 2022) |
 | Yahoo Finance | `yahoo_<ticker>.csv` | Daily adjusted closes of NVDA, MSFT, GOOGL, AMZN, META, AVGO, ICLN, TAN, FSLR, ENPH, NEE, ^GSPC, IEF, GLD, USO, QQQ, XLK, SOXX |
-| New York Fed, Kenneth French data library | `gscpi.csv`, `ff_factors.csv` | Optional; not used in the reported results |
 
 Any file that is missing from `data/raw` is downloaded automatically on the first run and saved there. Data providers revise past values, and Yahoo Finance adjusts past prices for later dividends and splits. To reproduce the published numbers exactly, use the files in `data/raw`. The monthly series used in all estimates are also given in `data_for_submission/techflation_monthly_dataset.csv`.
 
